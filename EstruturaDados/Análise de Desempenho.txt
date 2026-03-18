@@ -1,0 +1,5 @@
+Árvores B possuem melhor desempenho para grandes volumes de dados, pois possuem menor altura em comparação com árvores AVL. Isso reduz o número de acessos necessários para realizar buscas e inserções.
+
+Enquanto a AVL mantém balanceamento rígido, a árvore B permite múltiplos filhos por nó, aumentando o fator de ramificação.
+
+Em sistemas com milhões de registros, isso reduz significativamente o número de operações de leitura em disco.

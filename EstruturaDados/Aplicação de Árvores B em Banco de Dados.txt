@@ -1,0 +1,7 @@
+Uma árvore B pode ser utilizada como índice em banco de dados armazenando chaves ordenadas e ponteiros para registros.
+
+Quando um registro é inserido, a árvore se reorganiza automaticamente, mantendo baixo o número de níveis.
+
+Em cenários com milhões de registros, a árvore B permite buscas rápidas, pois reduz o número de acessos ao disco.
+
+Isso torna a estrutura ideal para sistemas de banco de dados e sistemas de arquivos.
